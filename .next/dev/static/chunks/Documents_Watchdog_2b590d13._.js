@@ -405,9 +405,10 @@ __turbopack_context__.s([
     "api",
     ()=>api
 ]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Documents$2f$Watchdog$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$1$2e$6_$40$babel$2b$core$40$7$2e$29$2e$0_react$2d$dom$40$19$2e$2$2e$3_react$40$19$2e$2$2e$3_$5f$react$40$19$2e$2$2e$3$2f$node_modules$2f$next$2f$dist$2f$build$2f$polyfills$2f$process$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = /*#__PURE__*/ __turbopack_context__.i("[project]/Documents/Watchdog/node_modules/.pnpm/next@16.1.6_@babel+core@7.29.0_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/build/polyfills/process.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$Documents$2f$Watchdog$2f$node_modules$2f2e$pnpm$2f$axios$40$1$2e$13$2e$5$2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Documents/Watchdog/node_modules/.pnpm/axios@1.13.5/node_modules/axios/lib/axios.js [app-client] (ecmascript)");
 ;
-const API_BASE = 'http://localhost:8000/api/v1';
+const API_BASE = ("TURBOPACK compile-time value", "https://watchdog-api-3cvs.onrender.com/api/v1") || 'http://localhost:8000/api/v1';
 const api = {
     verifyTransaction: async (userWallet, scammerWallet, signature)=>{
         const res = await __TURBOPACK__imported__module__$5b$project$5d2f$Documents$2f$Watchdog$2f$node_modules$2f2e$pnpm$2f$axios$40$1$2e$13$2e$5$2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].post(`${API_BASE}/verify`, {

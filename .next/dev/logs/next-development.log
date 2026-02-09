@@ -170,3 +170,6 @@ Import traces:
 https://nextjs.org/docs/messages/module-not-found
 [00:06:31.446] Server  LOG     ✓ Compiled in 1019ms
 [00:06:33.311] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:10:02.817] Server  LOG       Reload env: .env
+[01:10:02.930] Server  LOG       Reload env: .env
+[01:10:07.453] Server  LOG     ✓ Compiled in 0ms

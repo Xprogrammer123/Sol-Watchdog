@@ -442,7 +442,7 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$Documents$2f$Watchdog$2f$node_modules$2f2e$pnpm$2f$axios$40$1$2e$13$2e$5$2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Documents/Watchdog/node_modules/.pnpm/axios@1.13.5/node_modules/axios/lib/axios.js [app-ssr] (ecmascript)");
 ;
-const API_BASE = 'http://localhost:8000/api/v1';
+const API_BASE = ("TURBOPACK compile-time value", "https://watchdog-api-3cvs.onrender.com/api/v1") || 'http://localhost:8000/api/v1';
 const api = {
     verifyTransaction: async (userWallet, scammerWallet, signature)=>{
         const res = await __TURBOPACK__imported__module__$5b$project$5d2f$Documents$2f$Watchdog$2f$node_modules$2f2e$pnpm$2f$axios$40$1$2e$13$2e$5$2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"].post(`${API_BASE}/verify`, {
