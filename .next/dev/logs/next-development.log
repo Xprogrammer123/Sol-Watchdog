@@ -1,0 +1,172 @@
+[00:00:01.720] Server  LOG     ✓ Ready in 1201ms
+[00:03:18.892] Server  LOG     ○ Compiling / ...
+[00:03:23.747] Server  ERROR   ⨯ ./Documents/Watchdog/lib/api.ts:1:1
+Module not found: Can't resolve 'axios'
+> 1 | import axios from 'axios';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const API_BASE = 'http://localhost:8000/api/v1';
+  4 |
+
+
+
+Import traces:
+  Client Component Browser:
+    ./Documents/Watchdog/lib/api.ts [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/Watchdog/lib/api.ts [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:03:27.242] Browser ERROR   uncaughtError: Error: ./Documents/Watchdog/lib/api.ts:1:1
+Module not found: Can't resolve 'axios'
+> 1 | import axios from 'axios';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const API_BASE = 'http://localhost:8000/api/v1';
+  4 |
+
+
+
+Import traces:
+  Client Component Browser:
+    ./Documents/Watchdog/lib/api.ts [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/Watchdog/lib/api.ts [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:03:27.970] Browser ERROR   ./Documents/Watchdog/lib/api.ts:1:1
+Module not found: Can't resolve 'axios'
+> 1 | import axios from 'axios';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const API_BASE = 'http://localhost:8000/api/v1';
+  4 |
+
+Import traces:
+  Client Component Browser:
+    ./Documents/Watchdog/lib/api.ts [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/Watchdog/lib/api.ts [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:28.969] Browser ERROR   ./Documents/Watchdog/lib/api.ts:1:1
+Module not found: Can't resolve 'axios'
+> 1 | import axios from 'axios';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const API_BASE = 'http://localhost:8000/api/v1';
+  4 |
+
+Import traces:
+  Client Component Browser:
+    ./Documents/Watchdog/lib/api.ts [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/Watchdog/lib/api.ts [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:06:25.993] Browser ERROR   ./Documents/Watchdog/lib/api.ts:1:1
+Module not found: Can't resolve 'axios'
+> 1 | import axios from 'axios';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const API_BASE = 'http://localhost:8000/api/v1';
+  4 |
+
+Import traces:
+  Client Component Browser:
+    ./Documents/Watchdog/lib/api.ts [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/Watchdog/lib/api.ts [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:06:30.269] Browser ERROR   ./Documents/Watchdog/lib/api.ts:1:1
+Module not found: Can't resolve 'axios'
+> 1 | import axios from 'axios';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const API_BASE = 'http://localhost:8000/api/v1';
+  4 |
+
+Import traces:
+  Client Component Browser:
+    ./Documents/Watchdog/lib/api.ts [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/Watchdog/lib/api.ts [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:06:30.486] Browser ERROR   ./Documents/Watchdog/lib/api.ts:1:1
+Module not found: Can't resolve 'axios'
+> 1 | import axios from 'axios';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const API_BASE = 'http://localhost:8000/api/v1';
+  4 |
+
+Import traces:
+  Client Component Browser:
+    ./Documents/Watchdog/lib/api.ts [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/Watchdog/lib/api.ts [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:06:30.486] Browser ERROR   ./Documents/Watchdog/lib/api.ts:1:1
+Module not found: Can't resolve 'axios'
+> 1 | import axios from 'axios';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | const API_BASE = 'http://localhost:8000/api/v1';
+  4 |
+
+Import traces:
+  Client Component Browser:
+    ./Documents/Watchdog/lib/api.ts [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Client Component Browser]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Documents/Watchdog/lib/api.ts [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Client Component SSR]
+    ./Documents/Watchdog/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:06:31.446] Server  LOG     ✓ Compiled in 1019ms
+[00:06:33.311] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
